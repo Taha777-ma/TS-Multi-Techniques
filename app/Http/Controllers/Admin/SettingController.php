@@ -14,15 +14,18 @@ class SettingController extends Controller
             'site_name' => 'TS Multi-Techniques',
             'site_description' => 'Entreprise générale de bâtiment à Marrakech. Construction, gros œuvre, second œuvre, rénovation et travaux techniques.',
             'site_email' => 'ts.multitechniques@gmail.com',
-            'site_phone' => '',
+            'site_phone' => '0771272879',
             'site_whatsapp' => '0771272879',
             'site_address' => 'Marrakech, Maroc',
             'instagram' => 'https://www.instagram.com/ts.multitechniques/',
             'facebook' => 'https://www.facebook.com/profile.php?id=61594150618247',
         ];
 
+        $dbSettings = Setting::pluck('value', 'key')
+            ->reject(fn ($v) => is_null($v) || trim((string) $v) === '');
+
         $settings = collect($defaults)
-            ->merge(Setting::pluck('value', 'key'))
+            ->merge($dbSettings)
             ->all();
 
         return view('admin.settings.index', compact('settings'));

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="128" fill="#212B52"/>
+  <g transform="translate(80.21, 111.8) scale(0.7)">
+    <polygon points="151.93 328.41 112.68 355.25 112.68 241.78 151.93 218.77 151.93 328.41" fill="#FFFFFF"/>
+    <polygon points="160.73 321.64 208.77 291.86 208.77 135.76 160.73 168.02 160.73 321.64" fill="#FFFFFF"/>
+    <polygon points="218.25 110.95 264.72 79.82 264.49 255.32 218.25 284.64 218.25 110.95" fill="#FFFFFF"/>
+    <polygon points="275.77 0 316.15 25.9 319.08 288.7 275.77 258.7 275.77 0" fill="#FFFFFF"/>
+    <polygon points="332.17 41.24 373.9 65.15 374.58 324.34 330.36 298.4 332.17 41.24" fill="#FFFFFF"/>
+    <polygon points="385.63 335.4 385.63 305.62 502.25 400.25 385.63 335.4" fill="#FFFFFF"/>
+    <polygon points="102.19 355.25 101.34 331.96 0 411.98 102.19 355.25" fill="#FFFFFF"/>
+    <polygon points="30.79 411.98 264.72 321.64 484.88 408.26 264.72 272.24 30.79 411.98" fill="#FFFFFF"/>
+  </g>
+</svg>

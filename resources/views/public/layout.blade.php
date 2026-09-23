@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+    <link rel="shortcut icon" href="{{ asset('favicon.svg') }}">
     <title>{{ SEOMeta::getTitle() ?? 'TS Multi-Technique — Construction & Bâtiment à Marrakech' }}</title>
     <meta name="description" content="{{ SEOMeta::getDescription() ?? 'TS Multi-Technique, entreprise de construction et de travaux techniques à Marrakech.' }}">
     {!! OpenGraph::generate() !!}
