@@ -29,7 +29,7 @@
                     @if($category->type === 'blog')
                         <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full">Blog</span>
                     @else
-                        <span class="bg-green-100 text-[#D15031] text-xs px-2 py-1 rounded-full">Projet</span>
+                        <span class="bg-[#D15031]/10 text-[#D15031] text-xs px-2 py-1 rounded-full">Projet</span>
                     @endif
                 </td>
                 <td class="px-5 py-3">

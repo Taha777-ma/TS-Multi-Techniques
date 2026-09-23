@@ -41,7 +41,7 @@
             <nav class="hidden lg:flex items-center gap-8 xl:gap-10" aria-label="Navigation principale">
                 @foreach($navLinks as $link)
                 <a href="{{ route($link['route']) }}"
-                   class="font-jost text-xs uppercase tracking-[0.14em] font-medium text-white/85 hover:text-[#D15031] transition-colors duration-300 {{ request()->routeIs($link['match']) ? 'text-[#D15031]' : '' }}">
+                   class="font-jost text-xs uppercase tracking-[0.14em] font-bold text-white/85 hover:text-[#D15031] transition-colors duration-300 {{ request()->routeIs($link['match']) ? 'text-[#D15031]' : '' }}">
                     {{ $link['label'] }}
                 </a>
                 @endforeach
@@ -59,7 +59,7 @@
         <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Navigation principale">
                 @foreach($navLinks as $link)
                 <a href="{{ route($link['route']) }}"
-                   class="font-jost text-xs uppercase tracking-[0.14em] font-medium text-white/85 hover:text-[#D15031] transition-colors duration-300 {{ request()->routeIs($link['match']) ? 'text-[#D15031]' : '' }}">
+                   class="font-jost text-xs uppercase tracking-[0.14em] font-bold text-white/85 hover:text-[#D15031] transition-colors duration-300 {{ request()->routeIs($link['match']) ? 'text-[#D15031]' : '' }}">
                     {{ $link['label'] }}
                 </a>
                 @endforeach
@@ -79,7 +79,7 @@
                 <a href="{{ route($link['route']) }}"
                    class="flex flex-col items-center justify-center gap-1 py-2.5 {{ request()->routeIs($link['match']) ? 'text-[#D15031]' : 'text-white/75' }}">
                     <i class="fa-solid {{ $link['icon'] }} text-base"></i>
-                    <span class="font-jost text-[9px] uppercase tracking-wide leading-none">{{ $link['label'] }}</span>
+                    <span class="font-jost text-[9px] uppercase tracking-wide leading-none font-bold">{{ $link['label'] }}</span>
                 </a>
                 @if(request()->routeIs($link['match']))
                 <span class="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-[2px] bg-[#D15031] rounded-full"></span>

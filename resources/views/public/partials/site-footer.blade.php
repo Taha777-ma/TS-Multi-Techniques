@@ -1,10 +1,11 @@
 @php
     $footerInstagram = \App\Models\Setting::get('instagram') ?: 'https://www.instagram.com/ts.multitechniques/';
     $footerFacebook = \App\Models\Setting::get('facebook') ?: 'https://www.facebook.com/profile.php?id=61594150618247';
-    $footerEmail = \App\Models\Setting::get('site_email') ?: 'ts.multitechniques@gmail.com';
-    $footerPhone = \App\Models\Setting::get('site_phone');
-    $footerWhatsapp = \App\Models\Setting::get('site_whatsapp') ?: '0771272879';
-    $footerAddress = \App\Models\Setting::get('site_address') ?: '84 BD MOHAMED ZERKTOUNI RESIDENCE ALICE 1er ETAGE BUREAU N°18 GUELIZ';
+    $footerEmail = trim(\App\Models\Setting::get('site_email') ?? '') ?: 'ts.multitechniques@gmail.com';
+    $footerPhone = trim(\App\Models\Setting::get('site_phone') ?? '') ?: '0771272879';
+    $footerPhoneLink = preg_replace('/[^\d+]/', '', $footerPhone);
+    $footerWhatsapp = trim(\App\Models\Setting::get('site_whatsapp') ?? '') ?: '0771272879';
+    $footerAddress = trim(\App\Models\Setting::get('site_address') ?? '') ?: '84 BD MOHAMED ZERKTOUNI RESIDENCE ALICE 1er ETAGE BUREAU N°18 GUELIZ';
     $footerWhatsappLink = preg_replace('/\D+/', '', $footerWhatsapp);
     if (str_starts_with($footerWhatsappLink, '0')) {
         $footerWhatsappLink = '212' . substr($footerWhatsappLink, 1);
@@ -44,8 +45,7 @@
                     </a>
                     @endif
                     @if($footerEmail)
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to={{ urlencode($footerEmail) }}"
-                       target="_blank" rel="noopener noreferrer"
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to={{ urlencode($footerEmail) }}" target="_blank" rel="noopener noreferrer"
                        class="w-10 h-10 rounded-lg bg-white/10 hover:bg-[#D15031] text-white flex items-center justify-center transition-all duration-300"
                        aria-label="Email">
                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -114,12 +114,14 @@
                                 <span class="text-xs">{{ $footerWhatsapp }}</span>
                             </a>
                         </li>
-                        <li class="flex items-center gap-2.5">
-                            <i class="fa-solid fa-phone text-[#D15031] shrink-0"></i>
-                            <span class="text-xs">{{ $footerPhone ?: '0771272879' }}</span>
+                        <li>
+                            <a href="tel:{{ $footerPhoneLink }}" class="flex items-center gap-2.5 hover:text-[#D15031] transition-colors duration-300">
+                                <i class="fa-solid fa-phone text-[#D15031] shrink-0"></i>
+                                <span class="text-xs">{{ $footerPhone }}</span>
+                            </a>
                         </li>
                         <li>
-                            <a href="mailto:{{ $footerEmail }}" class="flex items-center gap-2.5 hover:text-[#D15031] transition-colors duration-300">
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to={{ urlencode($footerEmail) }}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 hover:text-[#D15031] transition-colors duration-300">
                                 <i class="fa-solid fa-envelope text-[#D15031] shrink-0"></i>
                                 <span class="text-xs break-all">{{ $footerEmail }}</span>
                             </a>

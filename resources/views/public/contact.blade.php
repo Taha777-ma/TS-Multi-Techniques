@@ -3,10 +3,14 @@
 @section('content')
 
 @php
+    $siteEmail = trim(\App\Models\Setting::get('site_email') ?? '') ?: 'ts.multitechniques@gmail.com';
+    $sitePhone = trim(\App\Models\Setting::get('site_phone') ?? '') ?: '+212 7 71 27 28 79';
+    $siteAddress = trim(\App\Models\Setting::get('site_address') ?? '') ?: '84 BD MOHAMED ZERKTOUNI RESIDENCE ALICE 1er ETAGE BUREAU N°18 GUELIZ';
+
     $contactCards = [
-        ['label' => 'Téléphone', 'value' => '+212 7 71 27 28 79', 'href' => 'tel:+212771272879'],
-        ['label' => 'Email', 'value' => 'ts.multitechniques@gmail.com', 'href' => 'mailto:ts.multitechniques@gmail.com'],
-        ['label' => 'Adresse', 'value' => '84 BD MOHAMED ZERKTOUNI RESIDENCE ALICE 1er ETAGE BUREAU N°18 GUELIZ', 'href' => null],
+        ['label' => 'Téléphone', 'value' => $sitePhone, 'href' => 'tel:' . preg_replace('/[^\d+]/', '', $sitePhone)],
+        ['label' => 'Email', 'value' => $siteEmail, 'href' => 'https://mail.google.com/mail/?view=cm&fs=1&to=' . urlencode($siteEmail), 'target' => '_blank'],
+        ['label' => 'Adresse', 'value' => $siteAddress, 'href' => null],
         ['label' => 'Horaires', 'value' => 'Lun - Sam : 9h00 - 18h00', 'href' => null],
     ];
 
@@ -63,7 +67,7 @@
                     <div class="divide-y divide-[#212B52]/10">
                         @foreach($contactCards as $item)
                             @if($item['href'])
-                                <a href="{{ $item['href'] }}" class="block py-4 group">
+                                <a href="{{ $item['href'] }}" @if(isset($item['target'])) target="{{ $item['target'] }}" rel="noopener noreferrer" @endif class="block py-4 group">
                                     <p class="font-jost text-[0.7rem] uppercase tracking-[0.16em] text-[#212B52]/42 font-bold">{{ $item['label'] }}</p>
                                     <p class="font-jost text-sm sm:text-base text-[#212B52] font-bold mt-1 group-hover:text-[#D15031] transition-colors">{{ $item['value'] }}</p>
                                 </a>

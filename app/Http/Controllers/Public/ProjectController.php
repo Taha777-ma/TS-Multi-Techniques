@@ -39,7 +39,7 @@ class ProjectController extends Controller
     {
         $project = Project::where('slug', $slug)
             ->where('status', 'published')
-            ->with('images')
+            ->with(['images', 'category'])
             ->firstOrFail();
 
         SEOMeta::setTitle($project->title . ' | TS Multi-Technique Marrakech');
@@ -57,7 +57,7 @@ class ProjectController extends Controller
         }
 
         $related = Project::published()
-            ->with('images')
+            ->with(['images', 'category'])
             ->where('id', '!=', $project->id)
             ->take(3)->get();
 

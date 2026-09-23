@@ -21,10 +21,10 @@
             <section class="w-full max-w-5xl overflow-hidden rounded-[1.35rem] bg-white shadow-[0_28px_80px_rgba(33,43,82,0.16)]">
                 <div class="grid min-h-[39rem] grid-cols-1 lg:grid-cols-[1.08fr_0.92fr]">
                     <aside class="relative hidden overflow-hidden bg-[#212B52] lg:block">
-                        <img src="{{ asset('images/image-home.png') }}"
+                        <img src="{{ asset('images/homepage-desktop.webp') }}"
                              alt="TS Multi-Techniques"
-                             class="absolute inset-0 h-full w-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-br from-[#101B3D]/90 via-[#212B52]/68 to-[#101B3D]/88"></div>
+                             class="absolute inset-0 h-full w-full object-cover object-center transform scale-105 opacity-55 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-br from-[#101B3D]/80 via-[#212B52]/55 to-[#101B3D]/80"></div>
 
                         <div class="relative z-10 flex h-full flex-col justify-between p-10 xl:p-12 text-white">
                             <a href="{{ route('home') }}" class="inline-flex w-fit">

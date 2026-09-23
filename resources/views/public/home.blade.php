@@ -11,9 +11,8 @@
 <section class="relative min-h-screen h-[100svh] flex flex-col justify-end overflow-hidden bg-[#212B52]">
     <picture class="absolute inset-0 block w-full h-full">
         <source media="(max-width: 767px)" type="image/webp" srcset="{{ asset('images/homepage-mobile.webp') }}">
-        <source media="(max-width: 767px)" srcset="{{ asset('images/homepage-mobile.png') }}">
         <source type="image/webp" srcset="{{ asset('images/homepage-desktop.webp') }}">
-        <img src="{{ asset('images/homepage-desktop.png') }}"
+        <img src="{{ asset('images/homepage-desktop.webp') }}"
              width="1681" height="936"
              alt="TS Multi-Techniques — Villa avec piscine à Marrakech"
              fetchpriority="high"
