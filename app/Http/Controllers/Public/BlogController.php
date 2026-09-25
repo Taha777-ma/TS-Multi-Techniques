@@ -6,11 +6,15 @@ use App\Http\Controllers\Controller;
 use App\Models\Post;
 use App\Models\Category;
 use Illuminate\Http\Request;
+use Artesaos\SEOTools\Facades\SEOMeta;
 
 class BlogController extends Controller
 {
     public function index(Request $request)
     {
+        SEOMeta::setTitle('Blog Construction & Bâtiment à Marrakech | TS Multi-Techniques', false);
+        SEOMeta::setDescription('Conseils, actualités et informations sur la construction, le bâtiment, la rénovation, l’étanchéité et le suivi de chantier.');
+
         $query = Post::where('status', 'published')
             ->with('category')
             ->latest('published_at');
