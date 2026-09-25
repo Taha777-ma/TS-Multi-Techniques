@@ -17,7 +17,7 @@
         '@type' => 'GeneralContractor',
         'name' => $siteName,
         'url' => url('/'),
-        'logo' => asset('images/logo-web.svg'),
+        'logo' => asset('images/ts-logo.png'),
         'description' => $siteDescription,
         'areaServed' => [
             '@type' => 'AdministrativeArea',

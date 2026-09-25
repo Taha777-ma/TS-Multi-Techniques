@@ -25,7 +25,7 @@
         {{-- Editorial header --}}
         <header class="max-w-4xl mx-auto text-center mb-10 sm:mb-14">
             <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center">
-                <img src="{{ asset('images/logo-web.svg') }}" alt="TS Multi-Techniques - Entreprise de construction à Marrakech" loading="lazy" decoding="async" class="h-10 w-10 opacity-80">
+                <img src="{{ asset('images/ts-logo.png') }}" alt="TS Multi-Techniques - Entreprise de construction à Marrakech" loading="lazy" decoding="async" class="h-10 w-10 opacity-80 object-contain">
             </div>
 
             <p class="font-jost text-xs uppercase tracking-[0.26em] text-[#D15031] font-semibold mb-5">

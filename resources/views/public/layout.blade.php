@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ SEOMeta::getTitle() ?? 'TS Multi-Technique — Construction & Bâtiment à Marrakech' }}</title>
-    <meta name="description" content="{{ SEOMeta::getDescription() ?? 'TS Multi-Technique, entreprise de construction et de travaux techniques à Marrakech.' }}">
+    <title>{{ SEOMeta::getTitle() ?? 'TS Multi-Techniques | Construction & Bâtiment à Marrakech' }}</title>
+    <meta name="description" content="{{ SEOMeta::getDescription() ?? 'TS Multi-Techniques est une entreprise de construction à Marrakech spécialisée en gros œuvre, second œuvre, étanchéité, rénovation et suivi de chantier.' }}">
+    <link rel="canonical" href="{{ url()->current() }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
     {!! OpenGraph::generate() !!}
     @stack('head')
     <link rel="preconnect" href="https://fonts.googleapis.com">
