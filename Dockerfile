@@ -45,8 +45,9 @@ RUN npm ci \
     && npm run build \
     && rm -rf node_modules
 
-# Permissions
-RUN chown -R www-data:www-data /var/www/html \
+# Storage link & Permissions
+RUN php artisan storage:link \
+    && chown -R www-data:www-data /var/www/html \
     && chmod -R 775 storage bootstrap/cache
 
 # Apache
