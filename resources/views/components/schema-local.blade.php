@@ -17,7 +17,7 @@
         '@type' => 'GeneralContractor',
         'name' => $siteName,
         'url' => url('/'),
-        'logo' => asset('images/logo-web-ice.svg'),
+        'logo' => asset('images/logo-web.svg'),
         'description' => $siteDescription,
         'areaServed' => [
             '@type' => 'AdministrativeArea',
