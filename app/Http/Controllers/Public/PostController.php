@@ -12,8 +12,8 @@ class PostController extends Controller
 {
     public function index()
     {
-        SEOMeta::setTitle('Blog Aménagement Paysager Marrakech | Atelier Hantiti');
-        SEOMeta::setDescription('Conseils, tendances et inspirations en aménagement paysager à Marrakech. Blog de l\'Atelier Hantiti, architecte paysagiste.');
+        SEOMeta::setTitle('Blog Construction & Bâtiment à Marrakech | TS Multi-Techniques');
+        SEOMeta::setDescription('Conseils, actualités et informations sur la construction, le bâtiment, la rénovation, l’étanchéité et le suivi de chantier à Marrakech.');
         SEOMeta::setKeywords(['blog paysagiste Marrakech', 'conseils jardin Marrakech', 'tendances jardins Marrakech', 'tarifs architecte paysagiste Marrakech']);
         OpenGraph::setTitle('Blog Aménagement Paysager Marrakech | Atelier Hantiti');
         OpenGraph::setDescription('Conseils et inspirations en aménagement paysager à Marrakech.');
@@ -32,8 +32,8 @@ class PostController extends Controller
             ->where('status', 'published')
             ->firstOrFail();
 
-        SEOMeta::setTitle($post->meta_title ?? $post->title . ' | Atelier Hantiti');
-        SEOMeta::setDescription($post->meta_description ?? $post->excerpt ?? 'Article du blog Atelier Hantiti.');
+        SEOMeta::setTitle($post->meta_title ?? $post->title . ' | TS Multi-Techniques');
+        SEOMeta::setDescription($post->meta_description ?? $post->excerpt ?? 'Article du blog TS Multi-Techniques sur la construction, le bâtiment et la rénovation à Marrakech.');
         SEOMeta::setKeywords([$post->title, 'blog paysagiste Marrakech', 'Atelier Hantiti']);
         OpenGraph::setTitle($post->meta_title ?? $post->title);
         OpenGraph::setDescription($post->meta_description ?? $post->excerpt ?? '');

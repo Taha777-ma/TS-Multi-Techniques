@@ -131,9 +131,8 @@
         </div>
     </div>
 
-    {{-- Integrated Bottom Rights Banner --}}
     <div class="bg-[#19213D] py-5 px-4 text-center text-xs text-white/65 border-t border-white/5 font-jost tracking-wider">
-        TS Multi-Techniques © {{ date('Y') }} — All Rights Reserved · Designed & Developed by Mohamed Taha El Aomari
+        TS Multi-Techniques © {{ date('Y') }} — All Rights Reserved · Designed & Developed by <a href="https://mohamed-taha-el-aomari.vercel.app/" target="_blank" rel="noopener noreferrer" class="hover:text-[#D15031] transition-colors duration-300">Mohamed Taha El Aomari</a>
     </div>
 
 </div>
