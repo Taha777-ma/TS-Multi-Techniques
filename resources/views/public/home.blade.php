@@ -405,10 +405,10 @@
                 Notre Processus
             </p>
             <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight mb-6">
-                Une méthode de travail claire pour garantir la réussite de chaque projet.
+                 De l’idée à la livraison, un parcours maîtrisé.
             </h2>
             <p class="font-jost text-sm sm:text-base text-[#212B52]/65 leading-relaxed max-w-2xl mx-auto">
-                Chez TS Multi-Techniques, chaque projet est réalisé selon un processus rigoureux, de l'étude initiale jusqu'à la livraison finale. Cette approche nous permet de garantir la qualité des travaux, le respect des délais et la satisfaction de nos clients.
+                Chez TS Multi-Techniques, chaque projet suit sept étapes claires, de l’étude initiale au suivi après livraison. Vous savez toujours où en est votre chantier, avec un interlocuteur dédié et un juste rapport qualité-prix.
             </p>
         </div>
 
