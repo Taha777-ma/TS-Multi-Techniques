@@ -87,13 +87,13 @@
             <div class="absolute top-[-50%] right-[-30%] w-[60%] h-[150%] rounded-full bg-[#D15031]/10 blur-[80px] pointer-events-none"></div>
             <div class="relative z-10 max-w-2xl mx-auto">
                 <h3 class="font-cinzel text-xl sm:text-2xl lg:text-3xl font-semibold mb-4">
-                    Un projet spécifique en tête ?
+                    Vous avez un projet de construction ?
                 </h3>
                 <p class="font-jost text-white/70 text-sm sm:text-base mb-8 leading-relaxed">
-                    Nos ingénieurs et techniciens étudient vos plans pour vous proposer des solutions optimales et un devis adapté à vos exigences de budget et de délais.
+                    Confiez-le à des professionnels. Nos ingénieurs et techniciens étudient votre dossier, vous conseillent et vous remettent un devis détaillé, sans engagement.
                 </p>
                 <a href="{{ route('contact') }}" class="btn-primary">
-                    Demander une étude gratuite
+                    OBTENIR MON DEVIS GRATUIT
                 </a>
             </div>
         </div>
