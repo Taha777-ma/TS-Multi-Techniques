@@ -15,10 +15,10 @@
     ];
 
     $processSteps = [
-        ['num' => '01', 'title' => 'Étude du besoin', 'text' => 'Nous analysons le terrain, les plans, les contraintes techniques, le budget et les priorités du client.'],
-        ['num' => '02', 'title' => 'Planification', 'text' => 'Nous préparons le planning, les lots, les matériaux et l’organisation des équipes avant le démarrage.'],
-        ['num' => '03', 'title' => 'Exécution', 'text' => 'Nos équipes interviennent sur le gros œuvre, le second œuvre, les travaux techniques et les finitions.'],
-        ['num' => '04', 'title' => 'Contrôle & livraison', 'text' => 'Chaque étape est vérifiée pour livrer un ouvrage propre, conforme et prêt à l’usage.'],
+        ['num' => '01', 'title' => 'ANALYSE DE VOTRE PROJET', 'text' => 'Terrain, plans, contraintes techniques, budget et priorités : nous étudions chaque élément avec minutie pour poser des fondations solides, au sens propre comme au figuré.'],
+        ['num' => '02', 'title' => 'PLANIFICATION MÉTICULEUSE', 'text' => 'Calendrier, lots, matériaux, équipes : tout est orchestré en amont, pour que votre chantier démarre sur des bases maîtrisées et avance sans à-coups.'],
+        ['num' => '03', 'title' => 'EXÉCUTION EXCELLENCE', 'text' => "Gros œuvre, second œuvre, lots techniques et finitions : nos équipes qualifiées œuvrent avec soin, dans le respect des règles de l'art."],
+        ['num' => '04', 'title' => 'CONTRÔLE & REMISE DES CLÉS', 'text' => 'Chaque étape est inspectée avec exigence, afin de vous livrer un ouvrage impeccable, conforme à vos attentes et prêt à être habité.'],
     ];
 
     $values = [
@@ -38,10 +38,10 @@
                     <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold">À propos</p>
                 </div>
                 <h1 class="font-cinzel text-3xl sm:text-5xl lg:text-6xl font-semibold text-[#212B52] leading-tight uppercase tracking-tight mb-6">
-                    Une entreprise de construction engagée sur le terrain
+                    L'art de bâtir, la rigueur en héritage
                 </h1>
                 <p class="font-jost text-base sm:text-lg text-[#212B52]/68 leading-relaxed max-w-2xl">
-                    TS Multi-Techniques accompagne les particuliers, promoteurs et professionnels dans leurs projets de construction, rénovation et travaux techniques à Marrakech et au Maroc.
+                    TS Multi-Techniques conçoit et édifie à Marrakech des villas et des bâtiments où l'élégance rencontre la solidité. Particuliers, promoteurs ou investisseurs : nous vous accompagnons de la première esquisse à la remise des clés, avec la précision d'un artisan et la rigueur d'un maître d'œuvre.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-3 mt-8">
                     <a href="{{ route('contact') }}" class="btn-primary">
@@ -102,14 +102,14 @@
                         <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold">Notre métier</p>
                     </div>
                     <h2 class="font-cinzel text-3xl sm:text-4xl font-semibold text-[#212B52] leading-tight uppercase tracking-tight mb-6">
-                        Construire durablement, coordonner précisément
+                        L'exigence du détail, la maîtrise de l'ensemble
                     </h2>
                     <div class="font-jost text-sm sm:text-base text-[#212B52]/68 leading-8 space-y-4">
                         <p>
-                            Notre rôle ne se limite pas à réaliser des travaux. Nous organisons les corps de métier, anticipons les contraintes, contrôlons l’avancement et veillons à ce que chaque décision technique serve la solidité, le confort et la valeur du projet.
+                            Construire ne se résume pas à élever des murs. Nous dirigeons chaque corps de métier avec précision, anticipons les aléas avant qu'ils ne surviennent et contrôlons chaque étape, afin que chaque décision technique serve la solidité, le confort et la valeur de votre bien.
                         </p>
                         <p>
-                            De la préparation du chantier aux finitions, TS Multi-Techniques privilégie une approche claire : écouter, planifier, exécuter proprement et livrer un résultat conforme aux attentes.
+                            De l'installation du chantier aux dernières finitions, TS Multi-Techniques suit une méthode rigoureuse : écouter, planifier, exécuter avec soin, puis livrer un ouvrage à la hauteur de vos ambitions.
                         </p>
                     </div>
                 </div>
