@@ -160,17 +160,17 @@
     <div class="max-w-[88rem] mx-auto px-4 sm:px-6">
         <div class="max-w-4xl mx-auto text-center">
             <p class="font-jost text-xs sm:text-sm uppercase tracking-[0.2em] text-[#D15031] mb-4">
-                Pourquoi nous
+                 NOTRE SAVOIR-FAIRE
             </p>
             <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight mb-8">
-                Pourquoi choisir TS Multi-Techniques pour vos travaux de construction&nbsp;?
+                 Bâtir avec exigence, livrer avec excellence
             </h2>
             <div class="font-jost text-sm sm:text-lg leading-relaxed text-[#212B52]/65 space-y-5">
                 <p>
-                    TS Multi-Techniques est une entreprise spécialisée dans les travaux de construction, le gros œuvre, le second œuvre, la rénovation et les travaux techniques. Grâce à notre expertise, nous accompagnons les particuliers, les entreprises et les professionnels dans la réalisation de projets résidentiels, commerciaux et industriels.
+                    Particuliers, entreprises ou professionnels : TS Multi-Techniques transforme vos ambitions en ouvrages solides et durables. Notre expertise couvre le gros œuvre, le second œuvre, la rénovation et les travaux techniques, pour un interlocuteur unique du début à la fin.
                 </p>
                 <p>
-                    Notre priorité est de garantir des constructions durables, des finitions de qualité et un respect rigoureux des délais. En combinant des matériaux performants, une équipe qualifiée et un suivi personnalisé, nous proposons des solutions sur mesure répondant aux normes les plus exigeantes du secteur du bâtiment.
+                    Notre promesse tient en quatre engagements : durabilité, qualité, ponctualité et un rapport qualité-prix irréprochable. Des matériaux performants, une équipe qualifiée et un suivi personnalisé nous permettent de concevoir des solutions sur mesure, conformes aux normes les plus exigeantes du bâtiment, sans jamais compromettre votre budget.
                 </p>
             </div>
         </div>
