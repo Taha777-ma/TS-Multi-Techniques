@@ -825,38 +825,38 @@
             {{-- Contenu à droite --}}
             <div class="lg:col-span-6 flex flex-col justify-center font-jost">
                 <p class="font-jost text-xs sm:text-sm uppercase tracking-[0.2em] text-[#D15031] mb-4 font-semibold">
-                    Un savoir-faire local en construction
+                     UN SAVOIR-FAIRE MARRAKCHI
                 </p>
                 <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight mb-6 uppercase">
-                    Construction et rénovation sur mesure à Marrakech
+                     L’art de construire, adapté à votre vision.
                 </h2>
 
                 <div class="font-jost text-sm sm:text-base leading-relaxed text-[#212B52]/65 mb-8 space-y-4">
                     <p>
-                        TS Multi-Techniques accompagne particuliers et professionnels dans leurs projets de construction, rénovation et travaux techniques. Notre expertise locale garantit des réalisations durables, conformes aux normes et adaptées au climat marocain.
+                         À Marrakech, TS Multi-Techniques allie savoir-faire technique et sens du détail pour réaliser des projets de construction et de rénovation sur mesure, durables et esthétiques.
                     </p>
                     <p>
-                        Chaque étape, du gros œuvre aux finitions esthétiques les plus fines, fait l'objet d'un engagement constant envers l'excellence.
+                        Notre maîtrise du contexte local, de la chaleur aux matériaux adaptés, garantit des ouvrages qui traversent le temps sans perdre leur éclat.
                     </p>
                 </div>
 
                 {{-- Liste de caractéristiques --}}
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 mb-8">
                     <div class="border-l-2 border-[#D15031] pl-4">
-                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">Sécurité & Standards</h3>
-                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Respect strict des normes en vigueur.</p>
+                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">RIGUEUR TECHNIQUE</h3>
+                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Des chantiers aux normes les plus exigeantes.</p>
                     </div>
                     <div class="border-l-2 border-[#D15031] pl-4">
-                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">Finition Premium</h3>
-                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Matériaux et détails haut de gamme.</p>
+                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">FINITION PREMIUM</h3>
+                        <p class="font-jost text-xs text-[#212B52]/70 mt-1"> L’élégance jusque dans les moindres détails.</p>
                     </div>
                     <div class="border-l-2 border-[#D15031] pl-4">
-                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">Garantie Décennale</h3>
-                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Confiance et sérénité sur le long terme.</p>
+                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">GARANTIE DÉCENNALE</h3>
+                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Un engagement sur le long terme.</p>
                     </div>
                     <div class="border-l-2 border-[#D15031] pl-4">
-                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">Suivi Intégral</h3>
-                        <p class="font-jost text-xs text-[#212B52]/70 mt-1">Interlocuteur unique de A à Z.</p>
+                        <h3 class="font-cinzel text-sm font-semibold text-[#212B52] uppercase tracking-wide">ACCOMPAGNEMENT COMPLET</h3>
+                        <p class="font-jost text-xs text-[#212B52]/70 mt-1"> De l’étude à la livraison.</p>
                     </div>
                 </div>
 
