@@ -27,7 +27,7 @@
             L'excellence au cœur de vos projets
         </p>
         <h1 class="font-cinzel text-3xl sm:text-5xl lg:text-6xl font-semibold text-white leading-tight tracking-tight mb-6 lg:whitespace-nowrap">
-            Construction de villas <em class="italic font-normal">à Marrakech</em>
+            Des villas conçues pour <em class="italic font-normal">l'éternité</em>
         </h1>
         <p class="font-jost text-white/75 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Maître d'œuvre de villas d'exception à Marrakech. Ts Multi-Technique allie rigueur technique, matériaux nobles et finition irréprochables.
@@ -182,8 +182,8 @@
     class="bg-[#F9F7F0] pb-16 sm:pb-24"
     x-data="{
         started: false,
-        values: [0, 0, 0, 0],
-        targets: [50, 5, 100, 100],
+        values: [0, 0, 0],
+        targets: [1, 10, 100],
         init() {
             const io = new IntersectionObserver(([entry]) => {
                 if (entry.isIntersecting && !this.started) {
@@ -211,71 +211,65 @@
 
         <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 px-4">
             <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight mb-4 uppercase">
-                Un savoir-faire au service de vos projets de construction.
+                L'art de bâtir, au service de vos plus beaux projets.
             </h2>
             <p class="font-jost text-sm sm:text-base leading-relaxed text-[#212B52]/75 max-w-2xl mx-auto">
-                Depuis plusieurs années, TS Multi-Techniques construit et rénove des bâtiments d'exception à Marrakech et dans tout le Maroc.
+                Villas, résidences ou édifices professionnels. À Marrakech comme partout au Maroc, TS Multi-Techniques érige villas et bâtiments d'envergure avec rigueur et élégance.
             </p>
         </div>
 
-        {{-- ONE CARD STATS CONTAINER (Bleu marque TS #212B52 uni, sans image de fond) --}}
-        <div class="relative rounded-2xl sm:rounded-3xl lg:rounded-[2.25rem] bg-[#212B52] text-white shadow-[0_20px_50px_rgba(33,43,82,0.18)] p-7 sm:p-10 lg:p-12 xl:p-14">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-8 xl:gap-12">
-                {{-- 50+ Projets réalisés --}}
-                <div class="flex flex-col">
-                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
-                        <span x-text="values[0]">0</span><span class="text-[#D15031]">+</span>
+        {{-- ONE CARD STATS CONTAINER (Bleu signature TS #212B52) --}}
+        <div class="relative rounded-2xl sm:rounded-3xl bg-[#212B52] text-white border border-white/10 shadow-[0_20px_50px_rgba(33,43,82,0.22)] max-w-2xl mx-auto px-4 py-8 sm:px-8 sm:py-10" style="background-color: #212B52;">
+            {{-- Titre interne de la carte --}}
+            <h3 class="font-cinzel text-lg sm:text-2xl font-semibold text-white text-center leading-snug max-w-md mx-auto mb-7 sm:mb-9">
+                Nos engagements, de la première pierre à la remise des clés
+            </h3>
+
+            {{-- 3 statistiques en 1 ligne horizontale avec séparateurs verticaux --}}
+            <div class="flex items-center justify-between max-w-xl mx-auto py-2" style="display: flex; flex-direction: row; align-items: center; justify-content: space-between;">
+                {{-- 1 Interlocuteur unique --}}
+                <div class="flex-1 text-center px-1 sm:px-3" style="flex: 1 1 0%;">
+                    <p class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-none mb-2 tabular-nums">
+                        <span x-text="values[0]">0</span>
                     </p>
-                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
-                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
-                        Projets réalisés
-                    </h3>
-                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
-                        Chantiers livrés avec rigueur technique et savoir-faire d'excellence à Marrakech et dans tout le Maroc.
+                    <p class="font-cinzel text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-white/90 leading-tight">
+                        Interlocuteur<br>unique
                     </p>
                 </div>
 
-                {{-- 5 Ans d'expérience --}}
-                <div class="flex flex-col">
-                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
-                        <span x-text="values[1]">0</span><span class="text-[#D15031]">+</span>
+                {{-- Séparateur vertical 1 --}}
+                <div class="w-px h-10 sm:h-14 bg-white/25 shrink-0" style="width: 1px; height: 3rem; background-color: rgba(255, 255, 255, 0.25);" aria-hidden="true"></div>
+
+                {{-- 10 ans Garantie décennale --}}
+                <div class="flex-1 text-center px-1 sm:px-3" style="flex: 1 1 0%;">
+                    <p class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-none mb-2 tabular-nums inline-flex items-baseline justify-center">
+                        <span x-text="values[1]">0</span><span class="text-[#D15031] text-xs sm:text-sm font-normal lowercase ml-1">ans</span>
                     </p>
-                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
-                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
-                        Ans d'expérience
-                    </h3>
-                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
-                        Une présence terrain solide et une maîtrise éprouvée de l'ensemble des corps d'état du bâtiment.
+                    <p class="font-cinzel text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-white/90 leading-tight">
+                        Garantie<br>décennale
                     </p>
                 </div>
 
-                {{-- 100% Livrés à temps --}}
-                <div class="flex flex-col">
-                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
-                        <span x-text="values[2]">0</span><span class="text-[#D15031]">%</span>
-                    </p>
-                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
-                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
-                        Livrés à temps
-                    </h3>
-                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
-                        Planification minutieuse, coordination quotidienne des équipes et respect strict de vos délais.
-                    </p>
-                </div>
+                {{-- Séparateur vertical 2 --}}
+                <div class="w-px h-10 sm:h-14 bg-white/25 shrink-0" style="width: 1px; height: 3rem; background-color: rgba(255, 255, 255, 0.25);" aria-hidden="true"></div>
 
-                {{-- 100% Clients satisfaits --}}
-                <div class="flex flex-col">
-                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
-                        <span x-text="values[3]">0</span><span class="text-[#D15031]">%</span>
+                {{-- 100% Sur mesure --}}
+                <div class="flex-1 text-center px-1 sm:px-3" style="flex: 1 1 0%;">
+                    <p class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-none mb-2 tabular-nums inline-flex items-baseline justify-center">
+                        <span x-text="values[2]">0</span><span class="text-[#D15031] text-base sm:text-xl font-normal ml-0.5">%</span>
                     </p>
-                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
-                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
-                        Clients satisfaits
-                    </h3>
-                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
-                        Un accompagnement clair de l'esquisse à la livraison, pour des ouvrages durables et impeccables.
+                    <p class="font-cinzel text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-white/90 leading-tight">
+                        Sur mesure
                     </p>
                 </div>
+            </div>
+
+            {{-- Bouton CTA arrondi terracotta --}}
+            <div class="mt-8 sm:mt-10 text-center">
+                <a href="{{ route('projects.index') }}"
+                   class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-[#D15031] text-white font-jost text-sm font-semibold tracking-wide shadow-md hover:bg-[#b83f23] hover:shadow-lg transition-all duration-300">
+                    Voir nos réalisations
+                </a>
             </div>
         </div>
     </div>
