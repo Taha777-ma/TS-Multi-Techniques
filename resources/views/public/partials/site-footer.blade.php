@@ -24,7 +24,7 @@
                 </div>
 
                 <p class="font-jost text-white/70 text-sm leading-relaxed max-w-sm">
-                    Entreprise générale de bâtiment à Marrakech. Nous concrétisons vos projets de construction de villas, gros œuvre, second œuvre et rénovations haut de gamme.
+                    Entreprise générale de bâtiment à Marrakech, TS Multi-Techniques donne vie à vos projets : villas d'exception, gros œuvre, second œuvre et rénovations haut de gamme, réalisés avec exigence et savoir-faire.
                 </p>
 
                 {{-- Social Buttons --}}
