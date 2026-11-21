@@ -209,54 +209,73 @@
 >
     <div class="max-w-[88rem] mx-auto px-4 sm:px-6">
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-16 items-end mb-10 sm:mb-14">
-            <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight max-w-xl">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 px-4">
+            <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight mb-4 uppercase">
                 Un savoir-faire au service de vos projets de construction.
             </h2>
-            <p class="font-jost text-sm sm:text-base leading-relaxed text-[#212B52]/75 max-w-md lg:ml-auto lg:pb-1">
+            <p class="font-jost text-sm sm:text-base leading-relaxed text-[#212B52]/75 max-w-2xl mx-auto">
                 Depuis plusieurs années, TS Multi-Techniques construit et rénove des bâtiments d'exception à Marrakech et dans tout le Maroc.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
-            {{-- 50+ --}}
-            <div class="relative overflow-hidden bg-white px-6 py-8 sm:px-7 sm:py-9 shadow-[0_8px_30px_rgba(33,43,82,0.06)] [clip-path:polygon(0_0,calc(100%-1.75rem)_0,100%_1.75rem,100%_100%,1.75rem_100%,0_calc(100%-1.75rem))]">
-                <i class="fa-solid fa-building text-[#D15031] text-xl mb-8 block" aria-hidden="true"></i>
-                <p class="font-cinzel text-5xl sm:text-6xl font-semibold text-[#212B52] leading-none mb-3 tabular-nums">
-                    <span x-text="values[0]">0</span><span class="text-[#D15031]">+</span>
-                </p>
-                <p class="font-cinzel text-base sm:text-lg font-semibold text-[#212B52] mb-6">Projets réalisés</p>
-                <p class="font-jost text-xs text-[#212B52]/75 text-right">Chantiers livrés</p>
-            </div>
+        {{-- ONE CARD STATS CONTAINER (Bleu marque TS #212B52 uni, sans image de fond) --}}
+        <div class="relative rounded-2xl sm:rounded-3xl lg:rounded-[2.25rem] bg-[#212B52] text-white shadow-[0_20px_50px_rgba(33,43,82,0.18)] p-7 sm:p-10 lg:p-12 xl:p-14">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-8 xl:gap-12">
+                {{-- 50+ Projets réalisés --}}
+                <div class="flex flex-col">
+                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
+                        <span x-text="values[0]">0</span><span class="text-[#D15031]">+</span>
+                    </p>
+                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
+                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
+                        Projets réalisés
+                    </h3>
+                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
+                        Chantiers livrés avec rigueur technique et savoir-faire d'excellence à Marrakech et dans tout le Maroc.
+                    </p>
+                </div>
 
-            {{-- 5 ans --}}
-            <div class="relative overflow-hidden bg-white px-6 py-8 sm:px-7 sm:py-9 shadow-[0_8px_30px_rgba(33,43,82,0.06)] [clip-path:polygon(0_0,calc(100%-1.75rem)_0,100%_1.75rem,100%_100%,1.75rem_100%,0_calc(100%-1.75rem))]">
-                <i class="fa-solid fa-calendar-check text-[#D15031] text-xl mb-8 block" aria-hidden="true"></i>
-                <p class="font-cinzel text-5xl sm:text-6xl font-semibold text-[#212B52] leading-none mb-3 tabular-nums">
-                    <span x-text="values[1]">0</span>
-                </p>
-                <p class="font-cinzel text-base sm:text-lg font-semibold text-[#212B52] mb-6">Ans d'expérience</p>
-                <p class="font-jost text-xs text-[#212B52]/75 text-right">Expertise terrain</p>
-            </div>
+                {{-- 5 Ans d'expérience --}}
+                <div class="flex flex-col">
+                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
+                        <span x-text="values[1]">0</span><span class="text-[#D15031]">+</span>
+                    </p>
+                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
+                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
+                        Ans d'expérience
+                    </h3>
+                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
+                        Une présence terrain solide et une maîtrise éprouvée de l'ensemble des corps d'état du bâtiment.
+                    </p>
+                </div>
 
-            {{-- 100% --}}
-            <div class="relative overflow-hidden bg-white px-6 py-8 sm:px-7 sm:py-9 shadow-[0_8px_30px_rgba(33,43,82,0.06)] [clip-path:polygon(0_0,calc(100%-1.75rem)_0,100%_1.75rem,100%_100%,1.75rem_100%,0_calc(100%-1.75rem))]">
-                <i class="fa-solid fa-clock text-[#D15031] text-xl mb-8 block" aria-hidden="true"></i>
-                <p class="font-cinzel text-5xl sm:text-6xl font-semibold text-[#212B52] leading-none mb-3 tabular-nums">
-                    <span x-text="values[2]">0</span><span>%</span>
-                </p>
-                <p class="font-cinzel text-base sm:text-lg font-semibold text-[#212B52] mb-6">Livrés à temps</p>
-                <p class="font-jost text-xs text-[#212B52]/75 text-right">Respect des délais</p>
-            </div>
+                {{-- 100% Livrés à temps --}}
+                <div class="flex flex-col">
+                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
+                        <span x-text="values[2]">0</span><span class="text-[#D15031]">%</span>
+                    </p>
+                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
+                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
+                        Livrés à temps
+                    </h3>
+                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
+                        Planification minutieuse, coordination quotidienne des équipes et respect strict de vos délais.
+                    </p>
+                </div>
 
-            {{-- 100% — carte mise en avant --}}
-            <div class="relative overflow-hidden bg-gradient-to-br from-[#212B52] to-[#D15031] px-6 py-8 sm:px-7 sm:py-9 shadow-[0_8px_30px_rgba(33,43,82,0.18)] [clip-path:polygon(0_0,calc(100%-1.75rem)_0,100%_1.75rem,100%_100%,1.75rem_100%,0_calc(100%-1.75rem))]">
-                <i class="fa-solid fa-handshake text-white/90 text-xl mb-8 block" aria-hidden="true"></i>
-                <p class="font-cinzel text-5xl sm:text-6xl font-semibold text-white leading-none mb-3 tabular-nums">
-                    <span x-text="values[3]">0</span><span>%</span>
-                </p>
-                <p class="font-cinzel text-base sm:text-lg font-semibold text-white mb-6">Clients satisfaits</p>
-                <p class="font-jost text-xs text-white/70 text-right">Confiance durable</p>
+                {{-- 100% Clients satisfaits --}}
+                <div class="flex flex-col">
+                    <p class="font-cinzel text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-none tabular-nums tracking-tight">
+                        <span x-text="values[3]">0</span><span class="text-[#D15031]">%</span>
+                    </p>
+                    <div class="h-[1.5px] w-full bg-white/35 my-4 sm:my-5" aria-hidden="true"></div>
+                    <h3 class="font-cinzel text-base sm:text-lg font-bold uppercase tracking-wider text-white mb-2">
+                        Clients satisfaits
+                    </h3>
+                    <p class="font-jost text-xs sm:text-sm text-white/75 leading-relaxed">
+                        Un accompagnement clair de l'esquisse à la livraison, pour des ouvrages durables et impeccables.
+                    </p>
+                </div>
             </div>
         </div>
     </div>
