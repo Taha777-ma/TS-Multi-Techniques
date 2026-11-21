@@ -31,12 +31,12 @@
                     <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold">Contact</p>
                 </div>
                 <h1 class="font-cinzel text-3xl sm:text-5xl lg:text-6xl font-semibold text-[#212B52] leading-tight uppercase tracking-tight">
-                    Parlons de votre projet de construction
+                    Donnons forme à votre projet
                 </h1>
             </div>
             <div class="lg:col-span-5">
                 <p class="font-jost text-base sm:text-lg text-[#212B52]/65 leading-relaxed lg:pb-2">
-                    Construction, rénovation, gros œuvre, second œuvre ou travaux techniques : décrivez votre besoin et notre équipe vous répond rapidement pour cadrer les prochaines étapes.
+                    Construction, rénovation, gros œuvre, second œuvre ou travaux techniques : confiez-nous votre ambition. Notre équipe vous répond dans les meilleurs délais pour définir, ensemble, les étapes de sa réalisation.
                 </p>
             </div>
         </div>
@@ -48,10 +48,10 @@
                     <div class="relative">
                         <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold mb-4">TS Multi-Techniques</p>
                         <h2 class="font-cinzel text-xl sm:text-2xl font-semibold uppercase tracking-wide leading-tight mb-5">
-                            Une réponse claire pour démarrer votre chantier
+                            UNE RÉPONSE PRÉCISE POUR LANCER VOTRE CHANTIER
                         </h2>
                         <p class="font-jost text-sm text-white/70 leading-relaxed">
-                            Nous analysons votre demande, la localisation, les contraintes techniques et le niveau de finition attendu afin de vous orienter avec précision.
+                            Nous étudions avec attention votre demande, l'emplacement, les contraintes techniques et le niveau de finition souhaité, afin de vous conseiller avec justesse et de vous proposer la solution la mieux adaptée.
                         </p>
                     </div>
                 </div>
