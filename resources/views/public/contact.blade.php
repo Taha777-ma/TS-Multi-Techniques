@@ -156,17 +156,14 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-8">
                     <article class="bg-[#F8F6F0] rounded-[1.35rem] p-6 border border-[#212B52]/8">
-                        <p class="font-cinzel text-3xl font-semibold text-[#D15031] mb-3">01</p>
                         <h3 class="font-jost text-sm font-bold text-[#212B52] uppercase tracking-[0.12em] mb-2">Analyse</h3>
                         <p class="font-jost text-sm text-[#212B52]/62 leading-relaxed">Nous étudions votre demande et les contraintes principales.</p>
                     </article>
                     <article class="bg-[#F8F6F0] rounded-[1.35rem] p-6 border border-[#212B52]/8">
-                        <p class="font-cinzel text-3xl font-semibold text-[#D15031] mb-3">02</p>
                         <h3 class="font-jost text-sm font-bold text-[#212B52] uppercase tracking-[0.12em] mb-2">Échange</h3>
                         <p class="font-jost text-sm text-[#212B52]/62 leading-relaxed">Nous clarifions les besoins, les priorités et le budget.</p>
                     </article>
                     <article class="bg-[#F8F6F0] rounded-[1.35rem] p-6 border border-[#212B52]/8">
-                        <p class="font-cinzel text-3xl font-semibold text-[#D15031] mb-3">03</p>
                         <h3 class="font-jost text-sm font-bold text-[#212B52] uppercase tracking-[0.12em] mb-2">Devis</h3>
                         <p class="font-jost text-sm text-[#212B52]/62 leading-relaxed">Nous vous orientons vers une solution claire et chiffrée.</p>
                     </article>
