@@ -22,9 +22,9 @@
     ];
 
     $values = [
-        ['title' => 'Qualité d’exécution', 'text' => 'Des matériaux adaptés, des équipes qualifiées et une attention constante portée aux détails.'],
-        ['title' => 'Transparence', 'text' => 'Des échanges clairs, un suivi régulier et des décisions expliquées à chaque phase du chantier.'],
-        ['title' => 'Sécurité', 'text' => 'Une organisation pensée pour protéger les équipes, le chantier et la qualité finale de l’ouvrage.'],
+        ['title' => 'Qualité d’exécution', 'text' => "Des matériaux soigneusement sélectionnés, des équipes qualifiées et une attention constante portée aux moindres détails."],
+        ['title' => 'Transparence', 'text' => "Des échanges clairs, un suivi régulier et des décisions toujours expliquées, à chaque phase de votre chantier."],
+        ['title' => 'Sécurité', 'text' => "Une organisation pensée pour protéger nos équipes, votre chantier et l'excellence de l'ouvrage final."],
     ];
 @endphp
 
@@ -131,9 +131,9 @@
             <div class="absolute inset-y-0 right-0 w-1/2 border-l border-white/5 opacity-50" aria-hidden="true"></div>
             <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                 <div class="lg:col-span-5">
-                    <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold mb-4">Engagement chantier</p>
+                    <p class="font-jost text-xs uppercase tracking-[0.2em] text-[#D15031] font-bold mb-4">NOTRE ENGAGEMENT SUR CHANTIER</p>
                     <h2 class="font-cinzel text-2xl sm:text-3xl font-semibold uppercase tracking-wide leading-tight">
-                        Une méthode claire pour des ouvrages fiables
+                       La clarté pour méthode, la fiabilité pour signature
                     </h2>
                 </div>
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
