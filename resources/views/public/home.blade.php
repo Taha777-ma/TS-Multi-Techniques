@@ -30,7 +30,7 @@
             Construction de villas <em class="italic font-normal">à Marrakech</em>
         </h1>
         <p class="font-jost text-white/75 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            TS Multi-Techniques, expert en construction, rénovation et travaux techniques. Qualité, fiabilité et savoir-faire au service de vos projets à Marrakech.
+            Maître d'œuvre de villas d'exception à Marrakech. Ts Multi-Technique allie rigueur technique, matériaux nobles et finition irréprochables.
         </p>
     </div>
 
@@ -50,7 +50,7 @@
                     Nos Services
                 </h2>
                 <p class="font-jost text-base sm:text-lg text-[#212B52]/75 leading-relaxed max-w-sm mb-6">
-                    TS Multi-Techniques vous accompagne de la conception à la livraison avec des services complets en construction, gros œuvre, second œuvre et rénovation.
+                    Chaque projet est une œuvre. TS Multi-Techniques orchestre chaque étape de sa réalisation : Gros Œuvre, Second Œuvre, étanchéité, coordination, design et conception, ainsi que le service après-vente.
                 </p>
                 <a href="{{ route('services.index') }}" class="btn-secondary">
                     Découvrir tous nos services
