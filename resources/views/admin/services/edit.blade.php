@@ -18,6 +18,14 @@
                 </div>
 
                 <div>
+                    <label class="block text-sm font-medium text-[#212B52] mb-1">Sous-titre</label>
+                    <input type="text" name="subtitle" value="{{ old('subtitle', $service->subtitle) }}"
+                           placeholder="ex: Le socle de votre projet"
+                           class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+                    @error('subtitle') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
+                </div>
+
+                <div>
                     <label class="block text-sm font-medium text-[#212B52] mb-1">Description</label>
                     <textarea name="description" rows="6"
                               class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">{{ old('description', $service->description) }}</textarea>

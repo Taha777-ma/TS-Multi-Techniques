@@ -32,6 +32,9 @@
                             </div>
                         @endif
                         <p class="font-medium text-[#212B52]">{{ $service->title }}</p>
+                        @if($service->subtitle)
+                            <p class="text-xs text-gray-400">{{ $service->subtitle }}</p>
+                        @endif
                     </div>
                 </td>
                 <td class="px-5 py-3">
