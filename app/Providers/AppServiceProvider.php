@@ -22,6 +22,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        try {
+            if (\Illuminate\Support\Facades\Schema::hasTable('services') && !\Illuminate\Support\Facades\Schema::hasColumn('services', 'subtitle')) {
+                \Illuminate\Support\Facades\Schema::table('services', function (\Illuminate\Database\Schema\Blueprint $table) {
+                    $table->string('subtitle')->nullable()->after('title');
+                });
+            }
+        } catch (\Throwable $e) {
+            // Évite de bloquer si les migrations ou la table ne sont pas accessibles
+        }
     }
 }

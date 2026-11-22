@@ -59,9 +59,14 @@
                 {{-- Text block --}}
                 <div class="p-8 flex flex-col justify-between flex-1">
                     <div>
-                        <h3 class="font-cinzel text-lg sm:text-xl font-bold text-[#212B52] mb-3 group-hover:text-[#D15031] transition-colors duration-300 uppercase tracking-wide leading-snug">
+                        <h3 class="font-cinzel text-lg sm:text-xl font-bold text-[#212B52] mb-1 group-hover:text-[#D15031] transition-colors duration-300 uppercase tracking-wide leading-snug">
                             {{ $service->title }}
                         </h3>
+                        @if($service->subtitle)
+                            <p class="font-jost text-xs uppercase tracking-wider text-[#D15031] font-semibold mb-3">
+                                {{ $service->subtitle }}
+                            </p>
+                        @endif
                         <p class="font-jost text-sm text-[#212B52]/65 leading-relaxed mb-8">
                             {{ Str::limit($service->description, 130) }}
                         </p>

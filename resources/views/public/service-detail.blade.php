@@ -49,6 +49,11 @@
                     <h1 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#212B52] leading-tight tracking-tight uppercase">
                         {{ $service->title }}
                     </h1>
+                    @if($service->subtitle)
+                        <p class="font-jost text-base sm:text-lg text-[#212B52]/70 font-medium mt-2">
+                            {{ $service->subtitle }}
+                        </p>
+                    @endif
                 </div>
 
                 {{-- Description text --}}

@@ -25,6 +25,7 @@ class ServiceController extends Controller
     {
         $request->validate([
             'title'       => 'required|string|max:255',
+            'subtitle'    => 'nullable|string|max:255',
             'description' => 'nullable|string',
             'icon'        => 'nullable|string|max:100',
             'image'       => 'nullable|image|max:2048',
@@ -53,12 +54,14 @@ class ServiceController extends Controller
     {
         $request->validate([
             'title'       => 'required|string|max:255',
+            'subtitle'    => 'nullable|string|max:255',
             'description' => 'nullable|string',
             'icon'        => 'nullable|string|max:100',
             'image'       => 'nullable|image|max:4096',
         ]);
 
         $service->title = $request->title;
+        $service->subtitle = $request->subtitle;
         $service->slug = Str::slug($request->title);
         $service->description = $request->description;
         if ($request->has('icon')) {
