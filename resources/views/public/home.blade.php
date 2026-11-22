@@ -27,7 +27,7 @@
             L'excellence au cœur de vos projets
         </p>
         <h1 class="font-cinzel text-3xl sm:text-5xl lg:text-6xl font-semibold text-white leading-tight tracking-tight mb-6 lg:whitespace-nowrap">
-            Des villas conçues pour <em class="italic font-normal">l'éternité</em>
+            CONSTRUCTION DE VILLAS À <em class="italic font-normal">MARRAKECH</em>
         </h1>
         <p class="font-jost text-white/75 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Maître d'œuvre de villas d'exception à Marrakech. Ts Multi-Technique allie rigueur technique, matériaux nobles et finition irréprochables.
