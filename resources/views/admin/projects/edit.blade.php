@@ -134,25 +134,10 @@
                        class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
             </div>
 
-            <div class="grid grid-cols-2 gap-3">
-                <div>
-                    <label class="block text-xs font-medium text-[#212B52] mb-1">Année</label>
-                    <input type="text" name="year" form="project-form" value="{{ old('year', $project->year ?? date('Y')) }}"
-                           placeholder="ex: 2026"
-                           class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
-                </div>
-                <div>
-                    <label class="block text-xs font-medium text-[#212B52] mb-1">Superficie</label>
-                    <input type="text" name="surface" form="project-form" value="{{ old('surface', $project->surface) }}"
-                           placeholder="ex: 450 m²"
-                           class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
-                </div>
-            </div>
-
             <div>
-                <label class="block text-xs font-medium text-[#212B52] mb-1">Durée des travaux</label>
-                <input type="text" name="duration" form="project-form" value="{{ old('duration', $project->duration) }}"
-                       placeholder="ex: 8 mois"
+                <label class="block text-xs font-medium text-[#212B52] mb-1">Année de réalisation</label>
+                <input type="text" name="year" form="project-form" value="{{ old('year', $project->year ?? date('Y')) }}"
+                       placeholder="ex: 2026"
                        class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
             </div>
         </div>

@@ -27,10 +27,32 @@
         $addSliderImage($fallbackPath);
     }
 
-    $technicalRows = collect([
-        ['label' => 'Catégorie', 'value' => $project->category?->name ?? 'Non défini'],
-        ['label' => 'Entreprise', 'value' => 'TS Multi-Techniques'],
-    ])->filter(fn ($row) => filled($row['value']))->values();
+    $technicalItems = [
+        [
+            'num' => '01',
+            'label' => 'CATÉGORIE',
+            'value' => $project->category?->name ?? 'Gros œuvre',
+            'icon' => 'fa-solid fa-city',
+        ],
+        [
+            'num' => '02',
+            'label' => 'ENTREPRISE',
+            'value' => $project->client ?: 'TS Multi-Techniques',
+            'icon' => 'fa-solid fa-briefcase',
+        ],
+        [
+            'num' => '03',
+            'label' => 'LOCALISATION',
+            'value' => $project->location ?: 'Marrakech, Maroc',
+            'icon' => 'fa-solid fa-location-dot',
+        ],
+        [
+            'num' => '04',
+            'label' => 'ANNÉE DE RÉALISATION',
+            'value' => $project->year ?: date('Y'),
+            'icon' => 'fa-solid fa-calendar-days',
+        ],
+    ];
 
     $qualityItems = [
         ['title' => 'Qualité', 'text' => 'Matériaux et finitions haut de gamme'],
@@ -178,23 +200,26 @@
             </article>
 
             <aside class="space-y-7 lg:sticky lg:top-28">
-                <div class="bg-white rounded-[1.45rem] sm:rounded-[1.65rem] p-7 sm:p-8 shadow-[0_18px_55px_rgba(33,43,82,0.09)] border border-[#212B52]/5">
-                    <h2 class="font-cinzel text-lg font-bold text-[#212B52] uppercase tracking-wide">Fiche Technique</h2>
-                    <span class="block w-10 h-px bg-[#D15031] mt-3 mb-5" aria-hidden="true"></span>
+                <div class="bg-white rounded-[1.45rem] sm:rounded-[1.65rem] p-6 sm:p-7 shadow-[0_18px_55px_rgba(33,43,82,0.08)] border border-[#212B52]/10">
+                    <div class="mb-3">
+                        <h2 class="font-cinzel text-lg font-bold text-[#212B52] uppercase tracking-wide">Fiche Technique</h2>
+                        <p class="font-jost text-xs uppercase tracking-[0.16em] text-[#212B52]/50 font-semibold mt-1">TS Multi-Techniques</p>
+                    </div>
+                    <div class="h-px w-full bg-[#212B52]/10 mb-2"></div>
 
-                    <ul class="font-jost">
-                        @foreach($technicalRows as $row)
-                        <li class="flex items-start gap-5 py-4 border-t border-[#212B52]/10 first:border-t-0">
-                            <span class="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#212B52] text-white text-xs font-bold tracking-wide">
-                                {{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}
-                            </span>
-                            <div>
-                                <p class="text-[0.7rem] uppercase text-[#212B52]/42 tracking-[0.15em] font-bold">{{ $row['label'] }}</p>
-                                <p class="text-sm sm:text-base font-bold text-[#212B52] leading-snug mt-1">{{ $row['value'] }}</p>
+                    <div class="divide-y divide-[#212B52]/10 font-jost">
+                        @foreach($technicalItems as $item)
+                        <div class="flex items-center gap-4 py-3.5 first:pt-2 last:pb-1">
+                            <div class="w-11 h-11 rounded-full bg-[#212B52] text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="{{ $item['icon'] }} text-base text-white"></i>
                             </div>
-                        </li>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs uppercase font-bold text-[#212B52] tracking-[0.12em]">{{ $item['num'] }} — {{ $item['label'] }}</p>
+                                <p class="text-sm sm:text-[0.92rem] text-[#212B52]/75 font-normal mt-0.5 truncate">{{ $item['value'] }}</p>
+                            </div>
+                        </div>
                         @endforeach
-                    </ul>
+                    </div>
                 </div>
 
                 <div class="relative overflow-hidden bg-[#101B3D] text-white rounded-[1.45rem] sm:rounded-[1.65rem] p-7 sm:p-8 shadow-[0_18px_45px_rgba(16,27,61,0.22)]">
