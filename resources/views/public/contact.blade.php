@@ -103,7 +103,7 @@
                             <div>
                                 <label for="name" class="contact-label">Nom complet *</label>
                                 <input id="name" type="text" name="name" value="{{ old('name') }}" required
-                                       placeholder="Votre nom"
+                                       placeholder="Nom et prénom"
                                        class="contact-field">
                                 @error('name') <p class="contact-error">{{ $message }}</p> @enderror
                             </div>
