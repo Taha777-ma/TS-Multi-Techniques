@@ -1,7 +1,7 @@
 @extends('public.layout')
 
 @push('head')
-    <link rel="preload" as="image" href="{{ asset('images/equipe.webp') }}">
+    <link rel="preload" as="image" href="{{ asset('images/profil-logo-ts.png') }}">
 @endpush
 
 @section('content')
@@ -48,9 +48,9 @@
 
             <div class="lg:col-span-6">
                 <div class="relative">
-                    <div class="about-social-image relative w-fit max-w-full mx-auto rounded-[1.65rem] overflow-hidden shadow-[0_24px_60px_rgba(33,43,82,0.16)] border border-white/70 bg-[#ECE9E3]">
-                        <img src="{{ asset('images/equipe.webp') }}"
-                             alt="Équipe TS Multi-Techniques sur un chantier"
+                    <div class="about-social-image relative w-fit max-w-full mx-auto rounded-[1.65rem] overflow-hidden shadow-[0_24px_60px_rgba(33,43,82,0.16)] border border-white/70 bg-[#F8F6F0]">
+                        <img src="{{ asset('images/profil-logo-ts.png') }}"
+                             alt="TS Multi-Techniques"
                              loading="lazy"
                              decoding="async"
                              class="about-social-image__photo block max-w-full h-auto max-h-[34rem] object-contain object-center">

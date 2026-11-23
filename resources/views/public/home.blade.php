@@ -120,7 +120,7 @@
                                 {{ $service->title }}
                             </h3>
                             <p class="font-jost text-sm text-[#212B52]/65 leading-snug">
-                                {{ Str::limit($service->description, 48) }}
+                                {{ $service->subtitle ?: Str::limit($service->description, 48) }}
                             </p>
                         </a>
                         @endforeach
@@ -813,15 +813,16 @@
                     <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(33,43,82,0.12)]">
                         <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80"
                              alt="Villa moderne réalisée par TS Multi-Techniques"
-                             class="w-full aspect-[4/3] object-cover transition-transform duration-700 hover:scale-105"
+                             class="w-full aspect-[4/3] object-cover grayscale transition-transform duration-700 hover:scale-105"
+                             style="filter: grayscale(100%);"
                              loading="lazy"
                              decoding="async">
                     </div>
 
                     {{-- Image superposée --}}
-                    <div class="absolute -bottom-8 -right-4 sm:-right-8 w-1/2 rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(33,43,82,0.2)] border-8 border-[#F9F7F0]">
-                        <img src="{{ asset('images/equipe.webp') }}"
-                             alt="Équipe TS Multi-Techniques sur un chantier"
+                    <div class="absolute -bottom-8 -right-4 sm:-right-8 w-1/2 rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(33,43,82,0.2)] border-8 border-[#F9F7F0] bg-[#F8F6F0]">
+                        <img src="{{ asset('images/profil-logo-ts.png') }}"
+                             alt="TS Multi-Techniques"
                              class="w-full aspect-square object-cover transition-transform duration-700 hover:scale-105"
                              loading="lazy"
                              decoding="async">
