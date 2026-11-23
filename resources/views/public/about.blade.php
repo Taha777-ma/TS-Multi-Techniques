@@ -7,18 +7,11 @@
 @section('content')
 
 @php
-    $stats = [
-        ['value' => '5+', 'label' => "Ans d'expérience", 'text' => 'Une présence terrain solide à Marrakech et au Maroc.'],
-        ['value' => '50+', 'label' => 'Projets livrés', 'text' => 'Villas, rénovations, bâtiments et travaux techniques.'],
-        ['value' => '100%', 'label' => 'Délais maîtrisés', 'text' => 'Planning, coordination et suivi régulier des équipes.'],
-        ['value' => '100%', 'label' => 'Suivi chantier', 'text' => 'Un accompagnement clair de la première visite à la livraison.'],
-    ];
-
     $processSteps = [
-        ['num' => '01', 'title' => 'ANALYSE DE VOTRE PROJET', 'text' => 'Terrain, plans, contraintes techniques, budget et priorités : nous étudions chaque élément avec minutie pour poser des fondations solides, au sens propre comme au figuré.'],
-        ['num' => '02', 'title' => 'PLANIFICATION MÉTICULEUSE', 'text' => 'Calendrier, lots, matériaux, équipes : tout est orchestré en amont, pour que votre chantier démarre sur des bases maîtrisées et avance sans à-coups.'],
-        ['num' => '03', 'title' => 'EXÉCUTION EXCELLENCE', 'text' => "Gros œuvre, second œuvre, lots techniques et finitions : nos équipes qualifiées œuvrent avec soin, dans le respect des règles de l'art."],
-        ['num' => '04', 'title' => 'CONTRÔLE & REMISE DES CLÉS', 'text' => 'Chaque étape est inspectée avec exigence, afin de vous livrer un ouvrage impeccable, conforme à vos attentes et prêt à être habité.'],
+        ['title' => 'ANALYSE DE VOTRE PROJET', 'text' => 'Terrain, plans, contraintes techniques, budget et priorités : nous étudions chaque élément avec minutie pour poser des fondations solides, au sens propre comme au figuré.'],
+        ['title' => 'PLANIFICATION MÉTICULEUSE', 'text' => 'Calendrier, lots, matériaux, équipes : tout est orchestré en amont, pour que votre chantier démarre sur des bases maîtrisées et avance sans à-coups.'],
+        ['title' => 'EXÉCUTION EXCELLENCE', 'text' => "Gros œuvre, second œuvre, lots techniques et finitions : nos équipes qualifiées œuvrent avec soin, dans le respect des règles de l'art."],
+        ['title' => 'CONTRÔLE & REMISE DES CLÉS', 'text' => 'Chaque étape est inspectée avec exigence, afin de vous livrer un ouvrage impeccable, conforme à vos attentes et prêt à être habité.'],
     ];
 
     $values = [
@@ -84,16 +77,6 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5 mb-16 sm:mb-20">
-            @foreach($stats as $stat)
-            <article class="bg-white p-7 sm:p-8 rounded-[1.35rem] border border-[#212B52]/6 shadow-[0_12px_34px_rgba(33,43,82,0.06)]">
-                <p class="font-cinzel text-4xl sm:text-5xl font-semibold text-[#212B52] leading-none mb-3">{{ $stat['value'] }}</p>
-                <h2 class="font-jost text-sm font-bold text-[#D15031] uppercase tracking-[0.13em] mb-3">{{ $stat['label'] }}</h2>
-                <p class="font-jost text-sm text-[#212B52]/60 leading-relaxed">{{ $stat['text'] }}</p>
-            </article>
-            @endforeach
-        </div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start mb-16 sm:mb-20">
             <div class="lg:col-span-5">
                 <div class="lg:sticky lg:top-28">
@@ -119,7 +102,6 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                     @foreach($processSteps as $step)
                     <article class="bg-white rounded-[1.35rem] p-7 border border-[#212B52]/6 shadow-[0_12px_34px_rgba(33,43,82,0.05)]">
-                        <p class="font-cinzel text-4xl font-semibold text-[#212B52]/12 mb-5">{{ $step['num'] }}</p>
                         <h3 class="font-cinzel text-lg font-semibold text-[#212B52] uppercase tracking-wide mb-3">{{ $step['title'] }}</h3>
                         <p class="font-jost text-sm text-[#212B52]/62 leading-relaxed">{{ $step['text'] }}</p>
                     </article>
