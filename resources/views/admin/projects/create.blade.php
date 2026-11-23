@@ -81,6 +81,50 @@
             </div>
         </div>
 
+        {{-- Fiche technique --}}
+        <div class="bg-[#F9F7F0] rounded-xl border border-gray-200 p-5 space-y-4">
+            <div>
+                <h3 class="text-sm font-semibold text-[#212B52]">Fiche technique</h3>
+                <p class="text-xs text-gray-500 mt-0.5">Informations affichées sur la page du projet</p>
+            </div>
+
+            <div>
+                <label class="block text-xs font-medium text-[#212B52] mb-1">Entreprise</label>
+                <input type="text" name="client" form="project-form" value="{{ old('client', 'TS Multi-Techniques') }}"
+                       placeholder="TS Multi-Techniques"
+                       class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+            </div>
+
+            <div>
+                <label class="block text-xs font-medium text-[#212B52] mb-1">Localisation</label>
+                <input type="text" name="location" form="project-form" value="{{ old('location', 'Marrakech, Maroc') }}"
+                       placeholder="ex: Marrakech, Maroc"
+                       class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+                <div>
+                    <label class="block text-xs font-medium text-[#212B52] mb-1">Année</label>
+                    <input type="text" name="year" form="project-form" value="{{ old('year', date('Y')) }}"
+                           placeholder="ex: 2026"
+                           class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-[#212B52] mb-1">Superficie</label>
+                    <input type="text" name="surface" form="project-form" value="{{ old('surface') }}"
+                           placeholder="ex: 450 m²"
+                           class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-xs font-medium text-[#212B52] mb-1">Durée des travaux</label>
+                <input type="text" name="duration" form="project-form" value="{{ old('duration') }}"
+                       placeholder="ex: 8 mois"
+                       class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#D15031]">
+            </div>
+        </div>
+
         {{-- Image de couverture --}}
         <div class="bg-[#F9F7F0] rounded-xl border border-gray-200 p-5 space-y-3">
             <h3 class="text-sm font-semibold text-[#212B52]">Image de couverture</h3>

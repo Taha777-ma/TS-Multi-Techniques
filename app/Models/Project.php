@@ -9,7 +9,7 @@ class Project extends Model
 {
     protected $fillable = [
         'category_id', 'title', 'slug', 'excerpt', 'description',
-        'client', 'location', 'surface', 'year', 'cover_image',
+        'client', 'location', 'surface', 'year', 'duration', 'cover_image',
         'is_featured', 'status', 'order'
     ];
 

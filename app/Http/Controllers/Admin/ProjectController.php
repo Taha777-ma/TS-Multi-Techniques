@@ -31,6 +31,11 @@ class ProjectController extends Controller
             'category_id' => 'nullable|exists:categories,id',
             'status'      => 'required|in:published,draft',
             'cover_image' => 'nullable|image|max:2048',
+            'client'      => 'nullable|string|max:255',
+            'location'    => 'nullable|string|max:255',
+            'surface'     => 'nullable|string|max:255',
+            'year'        => 'nullable|string|max:255',
+            'duration'    => 'nullable|string|max:255',
         ]);
 
         $data = $request->except('cover_image', 'images');
@@ -78,6 +83,11 @@ class ProjectController extends Controller
             'category_id' => 'nullable|exists:categories,id',
             'status'      => 'required|in:published,draft',
             'cover_image' => 'nullable|image|max:2048',
+            'client'      => 'nullable|string|max:255',
+            'location'    => 'nullable|string|max:255',
+            'surface'     => 'nullable|string|max:255',
+            'year'        => 'nullable|string|max:255',
+            'duration'    => 'nullable|string|max:255',
         ]);
 
         $data = $request->except('cover_image', 'images');
