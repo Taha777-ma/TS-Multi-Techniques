@@ -822,16 +822,18 @@
                     {{-- Image superposée --}}
                     <div class="absolute -bottom-8 -right-4 sm:-right-8 w-1/2 rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(33,43,82,0.2)] border-8 border-[#F9F7F0] bg-[#F8F6F0]">
                         <img src="{{ asset('images/profil-logo-ts.png') }}"
+                             onerror="if(this.src.includes('images/')){this.src='{{ asset('profil-logo-ts.png') }}';}"
                              alt="TS Multi-Techniques"
                              class="w-full aspect-square object-cover transition-transform duration-700 hover:scale-105"
                              loading="lazy"
                              decoding="async">
                     </div>
 
-                    {{-- Badge Expérience --}}
-                    <div class="absolute -top-6 -left-4 sm:-left-6 bg-[#212B52] text-white px-5 py-4 sm:px-6 sm:py-5 rounded-2xl shadow-xl flex flex-col items-center justify-center border border-white/10">
-                        <span class="font-cinzel text-3xl sm:text-4xl font-bold text-[#D15031] leading-none mb-1">5+</span>
-                        <span class="font-jost text-[10px] sm:text-xs uppercase tracking-widest text-white/70 text-center font-medium">Ans d'expérience</span>
+                    {{-- Badge Slogan --}}
+                    <div class="absolute -top-6 -left-4 sm:-left-6 bg-[#212B52] text-white px-5 py-3.5 sm:px-6 sm:py-4 rounded-2xl shadow-xl flex flex-col items-center justify-center border border-white/10 text-center">
+                        <span class="font-cinzel text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                            Au cœur de vos projets
+                        </span>
                     </div>
                 </div>
             </div>

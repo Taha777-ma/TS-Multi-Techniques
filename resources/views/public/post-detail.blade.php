@@ -71,7 +71,7 @@
         {{-- Article body --}}
         <article class="max-w-3xl mx-auto">
             @if($post->content)
-                <div class="post-article font-jost text-sm sm:text-base text-[#212B52]/72 leading-[1.95]">
+                <div class="post-article font-jost text-sm sm:text-base text-[#212B52]/80 leading-relaxed sm:leading-[1.68]">
                     {!! nl2br(e($post->content)) !!}
                 </div>
             @else
@@ -181,7 +181,7 @@
 
 <style>
     .post-article {
-        white-space: pre-line;
+        line-height: 1.68;
     }
 
     .post-article h2,
